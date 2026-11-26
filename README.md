@@ -538,3 +538,16 @@ See [history.md](history.md).
 [#21565]: https://github.com/hrydgard/ppsspp/issues/21565 "Improve search to support full-width chars and to clear search on navigation"
 [#21630]: https://github.com/hrydgard/ppsspp/issues/21630 "Refactor type-to-search code for reuse, use in cheats dialog"
 [#21595]: https://github.com/hrydgard/ppsspp/issues/21595 "loongarch: Fix Jit_WeightsU16Skin in VertexDecoderLoongArch64.cpp"
+
+<!-- station-x-repository-guide:start -->
+
+## Guía de esta copia
+
+### Organización
+[Core](./Core) agrupa el núcleo y [GPU](./GPU) el renderizado. [UI](./UI) contiene la interfaz compartida. Los directorios [android](./android), [Windows](./Windows) y [Qt](./Qt) reúnen código específico de plataforma.
+### Compilación y pruebas
+Identifica el objetivo en [CMakeLists.txt](./CMakeLists.txt) y [CMakePresets.json](./CMakePresets.json). Usa la guía del proyecto de origen para instalar las herramientas de tu plataforma y registra la revisión, la arquitectura y el backend gráfico al reproducir un error.
+### Referencia
+Consulta [LICENSE.TXT](./LICENSE.TXT) y las versiones oficiales del proyecto para comparar comportamiento.
+
+<!-- station-x-repository-guide:end -->
